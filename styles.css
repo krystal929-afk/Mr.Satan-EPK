@@ -125,6 +125,7 @@ a { color: inherit; text-decoration: none; }
 }
 .hero-logo {
   width: min(100%, 640px);
+  height: auto;
   margin-bottom: 0.2rem;
 }
 .hero h1, .section-shell h2 {
